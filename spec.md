@@ -11,7 +11,7 @@ A single-page dashboard that lets the owner and staff see today's sales at a gla
 | # | Requirement | How it is met |
 |---|-------------|---------------|
 | R1 | **Mobile friendly** | Mobile-first layout (designed at 360 px wide and scaled up), no horizontal scrolling, works in portrait and landscape, bottom navigation within thumb reach. |
-| R2 | **Large buttons and icons** | Every tap target is at least **56 × 56 px** (primary buttons 64 px tall). Icons are at least **32 px** (48 px in nav and KPI tiles). At least 12 px between tap targets. |
+| R2 | **Large buttons and icons** | Every tap target is at least **72 × 72 px** (primary buttons 84 px tall). Icons are at least **32 px** (40 px in the header and nav, 48 px in KPI tiles). At least 12 px between tap targets. |
 | R3 | **Use the logo and complementary colors** | The bakery logo appears in the header and on the splash/login screen. The whole palette comes from the logo's main color plus colors that complement it (see §4). |
 
 ## 3. Brand assets
@@ -90,7 +90,7 @@ Mobile (under 600 px): one column. Tablet (600–1023 px): two columns. Desktop 
 ┌──────────────────────────────┐
 │ (LOGO) The Bakery Shop [🔔]  │  Header, brand-chocolate, 72 px
 ├──────────────────────────────┤
-│ [Today] [Week] [Month]       │  Period chips, 56 px tall
+│ [Today] [Week] [Month]       │  Period chips, 72 px tall
 ├──────────────────────────────┤
 │ ┌────────────┐┌────────────┐ │
 │ │ 💰 Revenue ││ 🧾 Orders  │ │  KPI tiles (2 per row)
@@ -111,7 +111,7 @@ Mobile (under 600 px): one column. Tablet (600–1023 px): two columns. Desktop 
 ├──────────────────────────────┤
 │ Low stock / sold out alerts  │
 ├──────────────────────────────┤
-│  🏠     📊     🥐     ⚙️     │  Bottom nav, 72 px, icons 32 px
+│  🏠     📊     🥐     ⚙️     │  Bottom nav, 88 px, icons 40 px
 │ Home  Reports Products Settings│
 └──────────────────────────────┘
 ```
@@ -120,11 +120,11 @@ Mobile (under 600 px): one column. Tablet (600–1023 px): two columns. Desktop 
 
 ### 5.1 Header
 - Background `--brand-chocolate` with a 2 px `--brand-gold` bottom line (echoing the logo's rings). Logo in a white circle; "The Bakery Shop" in white serif text.
-- Notification bell button: 56 × 56 px, badge with the alert count.
+- Notification bell and refresh buttons: 72 × 72 px, badge with the alert count.
 
 ### 5.2 Period selector
 - Segmented chips: **Today**, **Week**, **Month**, **Custom** (date picker).
-- Each chip at least 56 px tall; the selected chip is filled `--brand-gold` with `--brand-ink` text; the others have a `--brand-caramel` outline.
+- Each chip at least 72 px tall; the selected chip is filled `--brand-gold` with `--brand-ink` text; the others have a `--brand-caramel` outline.
 
 ### 5.3 KPI tiles
 - Four tiles: **Revenue**, **Orders**, **Items sold**, **Average order value**.
@@ -141,23 +141,23 @@ Mobile (under 600 px): one column. Tablet (600–1023 px): two columns. Desktop 
 
 ### 5.6 Top sellers list
 - Top 5 products: product icon (40 px), name, units sold, revenue.
-- Each row at least 64 px tall; tapping a row opens the product's trend.
+- Each row at least 80 px tall; tapping a row opens the product's trend.
 
 ### 5.7 Stock alerts
 - Cards for products **low in stock** (`--warning`) and **sold out** (`--danger`), each with an icon and text label.
-- Large "Restock" button (64 px tall, full width on mobile).
+- Large "Restock" button (84 px tall, full width on mobile).
 
 ### 5.8 Bottom navigation
 - Four items: **Home**, **Reports**, **Products**, **Settings**.
-- 72 px tall, 32 px icons with text labels under them, active item in `--brand-chocolate` with a 4 px `--brand-croissant` top indicator; inactive items `--text-muted`.
+- 88 px tall, 40 px icons with text labels under them, active item in `--brand-chocolate` with a 4 px `--brand-croissant` top indicator; inactive items `--text-muted`.
 - Fixed to the bottom; respects the device safe area (`env(safe-area-inset-bottom)`).
 
 ### 5.9 Buttons
 | Type | Height | Style |
 |------|--------|-------|
-| Primary | 64 px | `--brand-chocolate` fill, white text, 16 px radius |
-| Secondary | 56 px | `--brand-caramel` 2 px outline, `--brand-chocolate` text |
-| Icon button | 56 × 56 px | 32 px icon, circular hit area |
+| Primary | 84 px | `--brand-chocolate` fill, white text, 16 px radius |
+| Secondary | 72 px | `--brand-caramel` 2 px outline, `--brand-chocolate` text |
+| Icon button | 72 × 72 px | 38 px icon, circular hit area |
 
 All buttons have a visible pressed state (`--brand-chocolate-dark`) and a focus ring (3 px `--complement-teal`).
 
@@ -191,7 +191,7 @@ All buttons have a visible pressed state (`--brand-chocolate-dark`) and a focus 
 
 ## 7. Accessibility and usability
 
-- Tap targets at least 56 × 56 px; text at least 16 px (base 18 px).
+- Tap targets at least 72 × 72 px; text at least 16 px (base 18 px).
 - WCAG AA contrast; trends shown with arrows and text as well as color.
 - All icons have text labels or `aria-label`s.
 - Supports system font scaling up to 200% without breaking the layout.
@@ -209,6 +209,6 @@ All buttons have a visible pressed state (`--brand-chocolate-dark`) and a focus 
 - [ ] Logo appears in the header, the splash screen and the home-screen icon.
 - [ ] Only the palette in §3.2 is used, and every text/background pair passes WCAG AA.
 - [ ] The logo file `assets/logo.png` is committed and is never stretched or recolored.
-- [ ] Every button and tappable element measures at least 56 × 56 px; icons at least 32 px.
+- [ ] Every button and tappable element measures at least 72 × 72 px; icons at least 32 px.
 - [ ] No horizontal scrolling at 360 px width; layout adapts at 600 px and 1024 px.
 - [ ] KPI tiles, hourly chart, category chart, top sellers and stock alerts all show correct values for Today / Week / Month.
