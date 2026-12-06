@@ -94,7 +94,7 @@ Mobile (under 600 px): one column. Tablet (600–1023 px): two columns. Desktop 
 
 ```
 ┌──────────────────────────────┐
-│ (LOGO) The Bakery Shop [🔔]  │  Header, brand-chocolate, 72 px
+│ (LOGO) The Bakery Shop [🔔]  │  Header, brand-green, 104 px
 ├──────────────────────────────┤
 │ [Today] [Week] [Month]       │  Period chips, 72 px tall
 ├──────────────────────────────┤
