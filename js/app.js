@@ -364,7 +364,7 @@
       const inset = Math.max(2, bw * 0.14), bx = m.l + i * bw;
       const last = i === days.length - 1;
       svg += `<path d="${barPath(bx + inset, y(x.qty), bw - inset * 2, y(0) - y(x.qty), 4)}" fill="${last ? COLOR.highlight : COLOR.current}"><title>${dateLabel(x.d)}: ${x.qty}</title></path>`;
-      if (last) svg += `<text x="${bx + bw / 2}" y="${y(x.qty) - 6}" text-anchor="middle" style="fill:#2A1A10;font-weight:700">${x.qty}</text>`;
+      if (last) svg += `<text x="${bx + bw / 2}" y="${y(x.qty) - 6}" text-anchor="middle" style="fill:#14261C;font-weight:700">${x.qty}</text>`;
       if (i % 2 === 1 || last) svg += `<text x="${bx + bw / 2}" y="${H - 8}" text-anchor="middle">${new Date(x.d).getDate()}</text>`;
     });
     svg += `</svg>`;

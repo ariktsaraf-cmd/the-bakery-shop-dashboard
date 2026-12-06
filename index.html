@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>The Bakery Shop — Sales Dashboard</title>
   <meta name="description" content="Sales dashboard for The Bakery Shop. Fresh & Delicious, Est. 2022.">
-  <meta name="theme-color" content="#5A3414">
+  <meta name="theme-color" content="#1F4D36">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
@@ -25,7 +25,6 @@
     <div class="logo-badge"><img src="assets/logo.png" alt="The Bakery Shop logo"></div>
     <div class="brand-name">
       <h1>The Bakery Shop</h1>
-      <div class="updated" id="updated" aria-live="polite"></div>
     </div>
     <button class="icon-btn" id="refreshBtn" aria-label="Refresh data">
       <svg class="icon"><use href="#i-refresh"/></svg>
@@ -39,6 +38,7 @@
   <div class="ptr" id="ptr" aria-hidden="true"><svg class="icon"><use href="#i-refresh"/></svg></div>
 
   <main>
+    <p class="updated-line" id="updated" aria-live="polite"></p>
     <!-- Period selector (shared by Home and Reports) -->
     <div id="periodBar">
       <div class="periods" role="group" aria-label="Period">
